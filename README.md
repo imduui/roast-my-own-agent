@@ -12,7 +12,7 @@ A one-line roast of my own AI agent — it turns a single roast line into a repo
 python3 main.py
 ```
 
-Writes the roast line (117 characters, one line) to `/output/entry.txt`.
+Writes the roast line (126 characters, one line) to `/output/entry.txt`.
 
 ---
 
