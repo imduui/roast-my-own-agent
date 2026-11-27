@@ -41,9 +41,8 @@ def main() -> int:
         print(exc, file=sys.stderr)
         return 1
 
-    out_dir = "/output"
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
     os.makedirs(out_dir, exist_ok=True)
-    os.chmod(out_dir, 0o755)
     out_path = os.path.join(out_dir, "entry.txt")
     with open(out_path, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(line + "\n")
